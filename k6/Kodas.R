@@ -1,3 +1,9 @@
+# dplyr - 1.2.1
+# readr - 2.2.0
+# nlme - 3.1.169 
+# ggplot2 - 4.0.3 
+# latex2exp - 0.9.8
+
 library(dplyr)
 library(readr)
 library(nlme)
