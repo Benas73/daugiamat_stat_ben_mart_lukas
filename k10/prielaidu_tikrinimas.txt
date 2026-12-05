@@ -1,0 +1,28 @@
+1. Normalumas
+
+Normalumas netenkinntas (žr. lt_histograms/ ir lt_boxcox_histograms/).
+Darytos box-cox transformacijos. Lambda reiksmes arti vieneto iskyrus trstplc.
+
+> lambda_values
+  ppltrst   pplfair    pplhlp   trstlgl   trstplc    stfdem 
+1.0112832 1.1319541 0.9994181 1.0442913 1.4774084 0.9673277 
+
+trstplc darom boxcox transformacija, kvantilių grafikas gražesnis truputi.
+
+2. Praleistos reiksmes
+
+- Vidutiniskai, 2,28 % praleistu reikšmių
+- Eilučių su bent viena praleista reikšme: 10,13 %
+
+3. Multikolinearumo taip pat nėra
+
+  variable  vif
+1  ppltrst 1.71
+2  pplfair 1.67
+3   pplhlp 1.52
+4  trstlgl 2.06
+5  trstplc 1.78
+6   stfdem 1.46
+
+
+
